@@ -1,25 +1,25 @@
 import React from "react";
 import { TouchableOpacity, Text, StyleSheet } from "react-native";
  
-const CustomBotton = ({ onPress, title }) => {
+const PokemonButton = ({ onPress, title }) => {
   return (
     <TouchableOpacity style={styles.button} onPress={onPress}>
       <Text style={styles.buttonText}>{title}</Text>
     </TouchableOpacity>
   );
 };
-export default CustomBotton;
+export default PokemonButton;
  
 const styles = StyleSheet.create({
   button: {
-    backgroundColor: "#FFCB05",
+    backgroundColor: "#10924d",
     paddingVertical: 10,
     paddingHorizontal: 20,
     borderRadius: 5,
     marginTop: 20,
   },
   buttonText: {
-    color: "#3B4CCA",
+    color: "#ffffff",
     fontSize: 16,
     fontWeight: "bold",
     textAlign: "center",

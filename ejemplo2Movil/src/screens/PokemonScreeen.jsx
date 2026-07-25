@@ -5,7 +5,7 @@ import { View, Text, StyleSheet, FlatList } from "react-native";
 // importamos los componentes PokemonCard y CustomButton
 // que se utilizaran para crear la pantalla de pokemon
 import PokemonCard from "../components/PokemonCard.jsx";
-import CustomButton from "../components/CustomBotton.jsx";
+import CustomButton from "../components/PokemonButton.jsx";
  
 //importamos el hook usePokemonData para obtener los datos de los Pokémon
 import usePokemonData from "../hooks/usePokemonData.js";
@@ -56,6 +56,8 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 24,
     fontWeight: "bold",
+    padding: 10,
+    marginTop: 40,
     marginBottom: 10,
   },
   text: {
